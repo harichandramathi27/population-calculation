@@ -1,0 +1,338 @@
+.calculator-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem 2rem 8rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 2rem;
+}
+
+.calculator-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 650px;
+  width: 100%;
+  margin-bottom: 8rem;
+  position: relative;
+}
+
+.calculator-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.calculator-header h1 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.calculator-header p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Form section */
+.form-section {
+  margin-bottom: 30px;
+  position: relative;
+  /* Ensure enough space for dropdowns */
+  min-height: 400px;
+  padding-bottom: 150px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+  position: relative;
+  z-index: auto;
+}
+
+/* Ensure dropdowns have enough space to open downward */
+.calculator-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 650px;
+  width: 100%;
+  margin-bottom: 3rem;
+  min-height: 600px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+/* Dropdown styles */
+.dropdown {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e1e8ed;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  color: #333;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  /* Use native dropdown appearance to ensure downward opening */
+  -webkit-appearance: menulist;
+  -moz-appearance: menulist;
+  appearance: menulist;
+  /* Force dropdown to always open downward */
+  position: relative;
+  z-index: 1;
+}
+
+/* Create space below each dropdown */
+.dropdown::after {
+  content: '';
+  display: block;
+  height: 200px;
+  width: 1px;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.dropdown:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.dropdown:hover {
+  border-color: #667eea;
+}
+
+/* Force dropdown options to appear below */
+.dropdown option {
+  background: white;
+  color: #333;
+  padding: 10px;
+  direction: ltr;
+}
+
+/* Additional styling for better dropdown behavior */
+.form-group {
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.form-group:nth-child(1) {
+  z-index: 3;
+}
+
+.form-group:nth-child(2) {
+  z-index: 2;
+}
+
+.form-group:nth-child(3) {
+  z-index: 1;
+}
+
+/* Button styles */
+.calculate-btn {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.calculate-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.calculate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Error message */
+.error-message {
+  background: #fee;
+  color: #c53030;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #c53030;
+  margin: 20px 0;
+  font-weight: 500;
+}
+
+/* Result section */
+.result-section {
+  margin: 30px 0;
+  animation: fadeInUp 0.5s ease;
+}
+
+.result-section h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.result-card {
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8f2ff 100%);
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid #e1e8ed;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.result-header {
+  margin-bottom: 20px;
+}
+
+.area-type {
+  background: #667eea;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.result-header h3 {
+  color: #2c3e50;
+  margin-top: 10px;
+  font-size: 1.3rem;
+}
+
+.population-count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e1e8ed;
+}
+
+.count-label {
+  font-weight: 600;
+  color: #7f8c8d;
+  font-size: 1rem;
+}
+
+.count-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #667eea;
+  text-align: right;
+}
+
+/* Info section */
+.info-section {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 30px;
+  border-left: 4px solid #667eea;
+}
+
+.info-section h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.info-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-section li {
+  padding: 8px 0;
+  color: #555;
+  position: relative;
+  padding-left: 20px;
+}
+
+.info-section li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .calculator-page {
+    padding: 1rem;
+    align-items: flex-start;
+    padding-top: 2rem;
+  }
+  
+  .calculator-container {
+    padding: 25px;
+  }
+  
+  .calculator-header h1 {
+    font-size: 2rem;
+  }
+  
+  .count-number {
+    font-size: 1.5rem;
+  }
+  
+  .population-count {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .calculator-page {
+    padding: 0.5rem;
+  }
+  
+  .calculator-container {
+    padding: 20px;
+  }
+  
+  .calculator-header h1 {
+    font-size: 1.8rem;
+  }
+}
